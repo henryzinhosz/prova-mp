@@ -1,0 +1,9 @@
+PROVA DE PROCURADOR DE JUSTIÇA | BRASIL CAPITAL RP
+
+1. Extraia o ZIP. Use um projeto privado com vercel.json, public e api na raiz. Não publique o código-fonte em um repositório público nem distribua o ZIP aos candidatos. A pasta api contém o gabarito e os segredos usados pelo servidor.
+2. Na Vercel, importe o repositório privado, use o preset Other, sem comando de build personalizado, e faça o deploy. O diretório de saída é public. Não envie só a pasta public. O arquivo HTML isolado não executa o servidor.
+3. Abra o endereço HTTPS publicado. Clique no texto “Brasil Capital • GTA RP” no cabeçalho e use as credenciais combinadas. A sessão dura uma hora. Use Sair ao terminar.
+4. Sem banco, solicite a cada candidato o JSON baixado após finalizar. Importe em Correção de provas. O protocolo é assinado, mas não é criptografado. Envie-o por canal privado. A versão manual não mantém a lista após recarregar. Guarde os arquivos baixados ao salvar cada correção.
+5. Para entrega automática entre aparelhos, conecte um banco Upstash Redis exclusivo ao projeto e configure UPSTASH_REDIS_REST_URL e UPSTASH_REDIS_REST_TOKEN nas variáveis de ambiente de produção da Vercel. Use um token de leitura e gravação. Faça novo deploy. Confira a mensagem “Recebimento automático ativo” e teste uma entrega antes de divulgar. O painel também aceita KV_REST_API_URL e KV_REST_API_TOKEN. A conexão não recupera entregas manuais anteriores automaticamente.
+6. Em Abrir prova confira erros, acertos e referências. No formato discursivo, dê as notas nos cinco casos. Salve a correção e use Imprimir / PDF para a cópia legível. A pontuação fica disponível à banca.
+7. O nome e o registro OAB são declarados pelo candidato. O site não valida identidade nem impede outra tentativa em outro navegador. Combine antes como tratar duplicidades. Compartilhe somente o endereço da prova.
